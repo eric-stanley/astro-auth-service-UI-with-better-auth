@@ -1,0 +1,34 @@
+@layer base {
+    .emerald {
+        --background: 155 50% 98%;
+        --foreground: 155 40% 10%;
+
+        --card: 155 50% 99%;
+        --card-foreground: 155 40% 10%;
+
+        --popover: 155 50% 99%;
+        --popover-foreground: 155 40% 10%;
+
+        --primary: 155 70% 40%;
+        /* Emerald Green */
+        --primary-foreground: 155 90% 98%;
+
+        --secondary: 155 30% 90%;
+        --secondary-foreground: 155 40% 10%;
+
+        --muted: 155 30% 90%;
+        --muted-foreground: 155 20% 40%;
+
+        --accent: 155 30% 90%;
+        --accent-foreground: 155 40% 10%;
+
+        --destructive: 0 85% 60%;
+        --destructive-foreground: 210 40% 98%;
+
+        --border: 155 30% 88%;
+        --input: 155 30% 88%;
+        --ring: 155 70% 40%;
+
+        --radius: 0.3rem;
+    }
+}

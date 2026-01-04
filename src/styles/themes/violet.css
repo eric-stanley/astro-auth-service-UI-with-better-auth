@@ -1,0 +1,35 @@
+@layer base {
+    .violet {
+        --background: 262 80% 96%;
+        /* Very light lavender background */
+        --foreground: 262 47% 10%;
+
+        --card: 262 80% 98%;
+        --card-foreground: 262 47% 10%;
+
+        --popover: 262 80% 98%;
+        --popover-foreground: 262 47% 10%;
+
+        --primary: 262 83% 58%;
+        /* Violet */
+        --primary-foreground: 210 40% 98%;
+
+        --secondary: 262 30% 90%;
+        --secondary-foreground: 262 47% 10%;
+
+        --muted: 262 30% 90%;
+        --muted-foreground: 262 10% 40%;
+
+        --accent: 262 30% 90%;
+        --accent-foreground: 262 47% 10%;
+
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 210 40% 98%;
+
+        --border: 262 30% 85%;
+        --input: 262 30% 85%;
+        --ring: 262 83% 58%;
+
+        --radius: 0.75rem;
+    }
+}

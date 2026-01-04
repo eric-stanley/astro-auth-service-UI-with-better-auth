@@ -1,0 +1,8 @@
+---
+import PublicLayout from '../layouts/PublicLayout.astro';
+import { DashboardPage } from '@/components/pages/Dashboard';
+---
+
+<PublicLayout title="Dashboard - Auth Service">
+  <DashboardPage client:load />
+</PublicLayout>

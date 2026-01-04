@@ -1,0 +1,8 @@
+---
+import AuthLayout from '../layouts/AuthLayout.astro';
+import { RegisterPage } from '@/components/pages/Register';
+---
+
+<AuthLayout title="Register - Auth Service">
+  <RegisterPage client:load />
+</AuthLayout>
